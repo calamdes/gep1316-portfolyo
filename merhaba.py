@@ -16,10 +16,17 @@ ad = input("Adınız nedir? ").strip()
 # Böylece onunla çıkarma işlemi yapabiliriz.
 dogum_yili = int(input("Doğum yılınız nedir? "))
 
-# Yaşı, bu yıldan doğum yılını çıkararak hesaplıyoruz.
-# (Doğum günü bu yıl henüz gelmediyse gerçek yaş 1 eksik olabilir.)
-yas = bu_yil - dogum_yili
+# KENDİ DEĞİŞİKLİĞİM: Doğum yılı bu yıldan büyükse (gelecekteyse) yaş eksi çıkıyordu
+# (ör. 2030 girince "-4 yaşına giriyorsun"). if-else ile bu durumu kontrol ediyorum.
+# Karşılaştırma operatörü ">" iki sayıdan soldakinin büyük olup olmadığını sorar.
+if dogum_yili > bu_yil:
+    # Koşul doğruysa yaş hesaplanmaz, kullanıcı uyarılır.
+    print(f"Uyarı: {dogum_yili} yılı henüz gelmedi! Lütfen doğum yılınızı kontrol edin.")
+else:
+    # Koşul yanlışsa (yıl geçerliyse) yaşı, bu yıldan doğum yılını çıkararak hesaplıyoruz.
+    # (Doğum günü bu yıl henüz gelmediyse gerçek yaş 1 eksik olabilir.)
+    yas = bu_yil - dogum_yili
 
-# f-string ile değişkenleri cümlenin içine yerleştirip karşılama mesajını yazdırıyoruz.
-print(f"Merhaba {ad}! GEP1316 dersine hoş geldin.")
-print(f"{bu_yil} yılında {yas} yaşına giriyorsun.")
+    # f-string ile değişkenleri cümlenin içine yerleştirip karşılama mesajını yazdırıyoruz.
+    print(f"Merhaba {ad}! GEP1316 dersine hoş geldin.")
+    print(f"{bu_yil} yılında {yas} yaşına giriyorsun.")
