@@ -1,0 +1,36 @@
+# GEP1316 Portfolyo – Muhammed Mustafa Koyuncu
+
+Bu depo, **GEP1316 Kodlama Okuryazarlığı** (2026-2027 Güz) dersi boyunca yaptığım çalışmaları içeriyor. Dönem sonunda kişisel portfolyoma dönüşecek.
+
+## Ben Kimim?
+
+Merhaba! Ben Muhammed Mustafa, **Dijital Oyun Tasarımı** öğrencisiyim. Oyunların yalnızca oynanan değil, tasarlanan ve test edilen sistemler olduğunu keşfettiğimden beri bu sistemlerin nasıl kurulduğunu öğrenmeye çalışıyorum.
+
+### İlgi Alanlarım
+
+- Oyun mekaniği ve sistem tasarımı
+- Seviye (level) tasarımı
+- Oyun testi ve kalite güvence (QA)
+- Godot ve Unity ile hızlı prototipleme
+- Blender ile 3D modelleme
+
+## Dersten Beklentim
+
+Bu dersten, tasarladığım fikirleri programcılara daha iyi anlatabilecek ve küçük prototipleri kendim kurabilecek kadar kodlama bilgisi edinmeyi bekliyorum. Ayrıca yapay zekâ araçlarını üretkenliğimi artıracak ama düşünmeyi bana bırakacak şekilde kullanmayı öğrenmek istiyorum.
+
+## Kodlama ve YZ'nin Mesleğimdeki Yeri
+
+Oyun tasarımında bir fikir, ancak oynanabilir hâle geldiğinde test edilebilir. Kâğıt üzerinde eğlenceli görünen bir mekanik, ekranda sıkıcı ya da dengesiz olabilir. Bu yüzden kodlama bilmek, bir tasarımcının fikrini programcıyı beklemeden prototipe dökmesini ve hızlıca denemesini sağlar. Kod okuyabilen bir tasarımcı, ekiple aynı dili konuşur ve isteklerinin teknik maliyetini daha iyi tahmin eder. Yapay zekâ ise bu süreci hızlandıran bir yardımcı: tekrarlayan kodları yazmak, hata ayıklamak, diyalog taslakları ya da test senaryoları üretmek için kullanılabilir. Örneğin Ödev 1'de elle yaptığım hata raporu önceliklendirmesi, küçük bir betikle otomatik hâle getirilebilir. Ancak YZ, bir oyunun neden eğlenceli olduğuna karar veremez; oyuncu deneyimini hissetmek ve son kararı vermek hâlâ tasarımcının işidir. Benim hedefim, YZ'yi bir araç olarak kullanan ama tasarım sorumluluğunu elden bırakmayan bir oyun tasarımcısı olmak.
+
+## Depodaki Dosyalar
+
+| Dosya | Açıklama |
+|---|---|
+| [`merhaba.py`](merhaba.py) | Adı ve doğum yılını alıp yaşı hesaplayan, karşılama mesajı yazan ilk Python programım |
+| [`PROMPTLAR.md`](PROMPTLAR.md) | Yapay zekâ ile çalışma günlüğüm ve YZ beyanım |
+| [`cikti.png`](cikti.png) | Programın çalışırken alınmış ekran görüntüsü |
+
+## Bağlantılar
+
+- [Python resmi eğitimi](https://docs.python.org/3/tutorial/)
+- [GitHub profilim](https://github.com/calamdes)
