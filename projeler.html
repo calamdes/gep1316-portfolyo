@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GEP1316 dersinde yaptığım ödev ve projeler.">
+  <title>Projeler · Muhammed Mustafa Koyuncu</title>
+  <link rel="icon" href="img/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">MM<span>K</span> · portfolyo</a>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="projeler.html" aria-current="page">Projeler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Karanlık moda geç">🌙</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <header class="page-title">
+        <h1>Projeler</h1>
+        <p>GEP1316 dersi boyunca yaptığım çalışmalar. Kategoriye göre filtreleyebilir veya arama yapabilirsiniz.</p>
+      </header>
+
+      <div class="toolbar">
+        <div class="filter-group" role="group" aria-label="Projeleri kategoriye göre filtrele">
+          <button class="filter-btn" type="button" data-filter="hepsi" aria-pressed="true">Hepsi</button>
+          <button class="filter-btn" type="button" data-filter="algoritma" aria-pressed="false">Algoritma</button>
+          <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">Python</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+        </div>
+        <div class="search-box">
+          <label for="project-search">Projelerde ara</label>
+          <input id="project-search" type="search" placeholder="ör. hesaplayıcı, QA" autocomplete="off">
+        </div>
+      </div>
+
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+
+      <div class="project-grid">
+        <article class="card project-card" data-category="algoritma">
+          <img src="img/odev1.jpg" width="800" height="500" loading="lazy" alt="Hata raporu önceliklendirme algoritmasının akış şeması: rapor döngüsü, açıklama kontrolü ve P1–P4 öncelik kararları">
+          <div class="project-body">
+            <span class="tag">Algoritma · Ödev 1</span>
+            <h3>Playtest Hata Raporlarını Önceliklendirme</h3>
+            <p>Oyun QA'sında playtest sonrası gelen hata raporlarını kategori, oyuncu sayısı ve tekrarlanabilirliğe göre P1–P4 önceliğine ayıran bir algoritma, sözde kod ve akış şeması.</p>
+            <p class="learned"><strong>Ne öğrendim:</strong> Her gün sezgiyle yaptığım bir işi döngü ve iç içe koşullarla adım adım yazınca, kuralların ne kadar net olması gerektiğini gördüm.</p>
+            <div class="project-links">
+              <a href="https://github.com/calamdes/gep1316-portfolyo/tree/main/odev1">GitHub'da incele<span class="sr-only"> (Ödev 1)</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="python">
+          <img src="img/odev2.jpg" width="800" height="500" loading="lazy" alt="merhaba.py programının konsol çıktısı: 2005 için yaş hesabı, 2030 için gelecek yıl uyarısı">
+          <div class="project-body">
+            <span class="tag">Python · Git · Ödev 2</span>
+            <h3>İlk GitHub Deposu ve merhaba.py</h3>
+            <p>Kullanıcının adını ve doğum yılını alıp yaşını hesaplayan ilk Python programım. Gelecekteki bir yıl girildiğinde uyarı veren bir if-else kontrolü eklendi. Depo anlamlı commit mesajlarıyla yönetildi.</p>
+            <p class="learned"><strong>Ne öğrendim:</strong> input() ile gelen verinin metin olduğunu, int() ile çevrilmesi gerektiğini ve Git'in her değişikliği nasıl kayıt altına aldığını öğrendim.</p>
+            <div class="project-links">
+              <a href="https://github.com/calamdes/gep1316-portfolyo/blob/main/merhaba.py">GitHub'da incele<span class="sr-only"> (Ödev 2)</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="python">
+          <img src="img/odev3.jpg" width="800" height="500" loading="lazy" alt="Düşmanı yenme süresi hesaplayıcısının konsol çıktısı: zırh sonrası hasar, DPS ve yenme süresi sonuçları">
+          <div class="project-body">
+            <span class="tag">Python · Ödev 3</span>
+            <h3>Düşmanı Yenme Süresi (DPS/TTK) Hesaplayıcısı</h3>
+            <p>Saldırı gücü, hız, kritik şans, düşman canı ve zırhından zırh sonrası hasarı, DPS'i, yenme süresini ve gereken vuruş sayısını hesaplayan oyun dengesi aracı. Altı test senaryosuyla doğrulandı.</p>
+            <p class="learned"><strong>Ne öğrendim:</strong> int() kesirli kısmı attığı için 3,33 vuruşu 3'e indiriyordu. Hatayı ancak bölmenin tam çıkmadığı bir test yakaladı; uç durum testlerinin önemini gördüm.</p>
+            <div class="project-links">
+              <a href="https://github.com/calamdes/gep1316-portfolyo/blob/main/hesaplayici.py">GitHub'da incele<span class="sr-only"> (Ödev 3)</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="web">
+          <img src="img/portfolyo.jpg" width="800" height="500" loading="lazy" alt="Bu portfolyo sitesinin ana sayfası: tanıtım metni, avatar ve odak alanları kartları">
+          <div class="project-body">
+            <span class="tag">HTML · CSS · JavaScript · Ara Değerlendirme 2</span>
+            <h3>Kişisel Web Portfolyosu</h3>
+            <p>Şu anda gezdiğiniz site. Dört sayfalı, duyarlı ve erişilebilir; karanlık mod, mobil menü, proje filtreleme/arama ve doğrulamalı iletişim formu içeriyor. GitHub Pages ile yayında.</p>
+            <p class="learned"><strong>Ne öğrendim:</strong> Anlamsal HTML, @media kuralları ve klavye erişimi; ayrıca YZ'nin ürettiği koddaki erişilebilirlik eksiklerini kontrol listesiyle bulup düzeltmeyi öğrendim.</p>
+            <div class="project-links">
+              <a href="https://github.com/calamdes/gep1316-portfolyo">GitHub'da incele<span class="sr-only"> (portfolyo)</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="empty-state" class="empty-state card">Aramanızla eşleşen proje bulunamadı. Farklı bir kelime deneyin veya "Hepsi" filtresini seçin.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Muhammed Mustafa Koyuncu · GEP1316 Kodlama Okuryazarlığı ödevi olarak hazırlandı.</p>
+      <p>Bu site çerez, analiz aracı veya üçüncü taraf betik (izleyici) kullanmaz. Yalnızca tema tercihiniz tarayıcınızda saklanır.</p>
+      <p><a href="https://github.com/calamdes/gep1316-portfolyo">Sitenin kaynak kodu (GitHub)</a></p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="icon-btn to-top" type="button" aria-label="Sayfanın başına dön">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

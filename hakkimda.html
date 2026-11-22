@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eğitimim, ilgi alanlarım ve kodlama ile yapay zekânın oyun tasarımındaki yeri.">
+  <title>Hakkımda · Muhammed Mustafa Koyuncu</title>
+  <link rel="icon" href="img/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">MM<span>K</span> · portfolyo</a>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html" aria-current="page">Hakkımda</a></li>
+          <li><a href="projeler.html">Projeler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Karanlık moda geç">🌙</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <header class="page-title">
+        <h1>Hakkımda</h1>
+        <p>Dijital Oyun Tasarımı öğrencisiyim. Oyunların nasıl hissettirdiği kadar, o hissi oluşturan kuralların nasıl kurulduğunu da merak ediyorum.</p>
+      </header>
+
+      <div class="about-grid">
+        <div>
+          <section aria-labelledby="edu-title">
+            <h2 id="edu-title">Eğitim</h2>
+            <ul class="timeline">
+              <li>
+                <strong>Dijital Oyun Tasarımı – Lisans</strong>
+                Bahçeşehir Üniversitesi (devam ediyor)
+              </li>
+              <li>
+                <strong>GEP1316 Kodlama Okuryazarlığı</strong>
+                2026-2027 Güz · Algoritma, Python, Git/GitHub ve web temelleri
+              </li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="ai-title">
+            <h2 id="ai-title">Kodlama ve YZ'nin mesleğimdeki yeri</h2>
+            <p>Oyun tasarımında bir fikir ancak oynanabilir hâle geldiğinde test edilebilir. Kâğıt üzerinde eğlenceli görünen bir mekanik ekranda sıkıcı ya da dengesiz olabilir. Bu yüzden kodlama bilmek, bir tasarımcının fikrini programcıyı beklemeden prototipe dökmesini sağlar. Kod okuyabilen bir tasarımcı ekiple aynı dili konuşur ve isteklerinin teknik maliyetini daha iyi tahmin eder.</p>
+            <p>Bu dönem bunun somut örneklerini gördüm. Ödev 1'de elle yaptığım hata raporu önceliklendirmesi, aslında küçük bir programla otomatikleştirilebilecek bir algoritmaydı. Ödev 3'te yazdığım DPS hesaplayıcısı, oyun dengesini his yerine sayılarla tartışmamı sağladı. Aynı ödevde basit bir <code>int()</code> yuvarlamasının "düşman 3 vuruşta ölür" gibi yanlış bir tasarım kararına yol açabileceğini de test ederek öğrendim.</p>
+            <p>Yapay zekâ bu süreci hızlandıran güçlü bir yardımcı. Tekrarlayan kodları yazmak, hata ayıklamak, diyalog taslakları ve test senaryoları üretmek için kullanılabiliyor. Ancak YZ'nin ürettiği kod da hata içerebiliyor ve bir oyunun neden eğlenceli olduğuna karar veremiyor. Oyuncu deneyimini hissetmek, sonucu test etmek ve son kararı vermek hâlâ tasarımcının işi. Hedefim, YZ'yi araç olarak kullanan ama tasarım sorumluluğunu elden bırakmayan bir oyun tasarımcısı olmak.</p>
+          </section>
+        </div>
+
+        <aside class="card" aria-labelledby="interest-title">
+          <h2 id="interest-title" style="margin-top:0">İlgi alanlarım</h2>
+          <ul class="interest-list">
+            <li>Oyun mekaniği</li>
+            <li>Sistem tasarımı</li>
+            <li>Seviye tasarımı</li>
+            <li>Oyun testi (QA)</li>
+            <li>Godot</li>
+            <li>Unity</li>
+            <li>Blender ile 3D</li>
+            <li>Python</li>
+          </ul>
+          <h3 style="margin-top:1.4rem">Bu derste öğrendiğim araçlar</h3>
+          <ul>
+            <li>Akış şeması ve sözde kod</li>
+            <li>Python (değişkenler, koşullar)</li>
+            <li>Git ve GitHub</li>
+            <li>HTML, CSS, JavaScript</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Muhammed Mustafa Koyuncu · GEP1316 Kodlama Okuryazarlığı ödevi olarak hazırlandı.</p>
+      <p>Bu site çerez, analiz aracı veya üçüncü taraf betik (izleyici) kullanmaz. Yalnızca tema tercihiniz tarayıcınızda saklanır.</p>
+      <p><a href="https://github.com/calamdes/gep1316-portfolyo">Sitenin kaynak kodu (GitHub)</a></p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="icon-btn to-top" type="button" aria-label="Sayfanın başına dön">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

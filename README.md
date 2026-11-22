@@ -1,6 +1,8 @@
 # GEP1316 Portfolyo – Muhammed Mustafa Koyuncu
 
-Bu depo, **GEP1316 Kodlama Okuryazarlığı** (2026-2027 Güz) dersi boyunca yaptığım çalışmaları içeriyor. Dönem sonunda kişisel portfolyoma dönüşecek.
+Bu depo, **GEP1316 Kodlama Okuryazarlığı** (2026-2027 Güz) dersi boyunca yaptığım çalışmaları ve kişisel web portfolyomu içeriyor.
+
+🌐 **Canlı site:** https://calamdes.github.io/gep1316-portfolyo/
 
 ## Ben Kimim?
 
@@ -26,6 +28,10 @@ Oyun tasarımında bir fikir, ancak oynanabilir hâle geldiğinde test edilebili
 
 | Dosya | Açıklama |
 |---|---|
+| [`index.html`](index.html), [`hakkimda.html`](hakkimda.html), [`projeler.html`](projeler.html), [`iletisim.html`](iletisim.html) | Ara Değerlendirme 2: portfolyo sitesinin dört sayfası |
+| [`style.css`](style.css), [`script.js`](script.js) | Tüm sayfaların ortak stil ve JavaScript dosyaları (karanlık mod, mobil menü, proje filtreleme, form doğrulama, yukarı çık) |
+| [`img/`](img) | Avatar ve proje kartı görselleri |
+| [`odev1/`](odev1) | Ödev 1: hata raporu önceliklendirme algoritması ve akış şeması |
 | [`merhaba.py`](merhaba.py) | Adı ve doğum yılını alıp yaşı hesaplayan, karşılama mesajı yazan ilk Python programım |
 | [`PROMPTLAR.md`](PROMPTLAR.md) | Yapay zekâ ile çalışma günlüğüm ve YZ beyanım |
 | [`cikti.png`](cikti.png) | Programın çalışırken alınmış ekran görüntüsü |

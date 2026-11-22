@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Muhammed Mustafa Koyuncu – Dijital Oyun Tasarımı öğrencisi portfolyosu.">
+  <title>Muhammed Mustafa Koyuncu · Portfolyo</title>
+  <link rel="icon" href="img/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">MM<span>K</span> · portfolyo</a>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="projeler.html">Projeler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Karanlık moda geç">🌙</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">DİJİTAL OYUN TASARIMI ÖĞRENCİSİ</p>
+        <h1 id="hero-title">Merhaba, ben Muhammed Mustafa.</h1>
+        <p class="lead">Oyunları yalnızca oynanan değil, tasarlanan ve test edilen sistemler olarak görüyorum. Bu portfolyoda GEP1316 Kodlama Okuryazarlığı dersinde algoritmadan Python'a, Python'dan web'e uzanan çalışmalarımı bulabilirsiniz.</p>
+        <div class="hero-actions">
+          <a class="btn" href="projeler.html">Projelerimi gör</a>
+          <a class="btn btn-outline" href="iletisim.html">İletişime geç</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img class="avatar" src="img/avatar.svg" width="320" height="320" alt="Mor-turkuaz arka planda beyaz bir oyun kumandası ve MMK baş harfleri bulunan avatar">
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="focus-title">
+      <h2 id="focus-title">Neye odaklanıyorum?</h2>
+      <div class="highlights">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎮</div>
+          <h3>Sistem tasarımı</h3>
+          <p>Oyun mekaniklerinin ve dengenin arkasındaki kuralları ve formülleri anlamak.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🐞</div>
+          <h3>Test ve QA</h3>
+          <p>Hataları sistemli biçimde bulmak, önceliklendirmek ve test senaryoları yazmak.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛠️</div>
+          <h3>Hızlı prototip</h3>
+          <p>Fikirleri programcıyı beklemeden kodla denenebilir hâle getirmek.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="latest-title">
+      <h2 id="latest-title">Son çalışma</h2>
+      <article class="card">
+        <span class="tag">Python</span>
+        <h3>Düşmanı Yenme Süresi Hesaplayıcısı</h3>
+        <p>Karakterin saldırı değerleriyle düşmanın can ve zırhından DPS'i ve düşmanı yenme süresini hesaplayan bir Python programı. Yazarken programdaki gizli bir yuvarlama hatasını test tablosuyla buldum.</p>
+        <p><a href="projeler.html">Tüm projeleri incele →</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Muhammed Mustafa Koyuncu · GEP1316 Kodlama Okuryazarlığı ödevi olarak hazırlandı.</p>
+      <p>Bu site çerez, analiz aracı veya üçüncü taraf betik (izleyici) kullanmaz. Yalnızca tema tercihiniz tarayıcınızda saklanır.</p>
+      <p><a href="https://github.com/calamdes/gep1316-portfolyo">Sitenin kaynak kodu (GitHub)</a></p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="icon-btn to-top" type="button" aria-label="Sayfanın başına dön">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
