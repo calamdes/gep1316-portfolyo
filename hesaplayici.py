@@ -57,7 +57,7 @@ else:
 
     # Hiç kritik gelmezse kaç vuruş gerekir? Kesirli vuruş olmaz;
     # 3,3 vuruş aslında 4 vuruş demektir, bu yüzden YUKARI yuvarlıyoruz.
-    vurus_sayisi = int(dusman_can / vurus_hasari)  # int
+    vurus_sayisi = math.ceil(dusman_can / vurus_hasari)  # int
 
     # Düşman tasarım hedefinden uzun sürüyorsa "zor" kabul edilir (bool).
     zor_dusman = yenme_suresi > HEDEF_SURE
