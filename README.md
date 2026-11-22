@@ -29,6 +29,8 @@ Oyun tasarımında bir fikir, ancak oynanabilir hâle geldiğinde test edilebili
 | [`merhaba.py`](merhaba.py) | Adı ve doğum yılını alıp yaşı hesaplayan, karşılama mesajı yazan ilk Python programım |
 | [`PROMPTLAR.md`](PROMPTLAR.md) | Yapay zekâ ile çalışma günlüğüm ve YZ beyanım |
 | [`cikti.png`](cikti.png) | Programın çalışırken alınmış ekran görüntüsü |
+| [`hesaplayici.py`](hesaplayici.py) | Ödev 3: Oyun dengesi için düşmanı yenme süresi (DPS/TTK) hesaplayıcısı |
+| [`hesaplayici_cikti.png`](hesaplayici_cikti.png) | Hesaplayıcının üç test girdisiyle çalışırken alınmış ekran görüntüsü |
 
 ## Bağlantılar
 
