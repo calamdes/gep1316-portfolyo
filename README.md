@@ -37,6 +37,8 @@ Oyun tasarımında bir fikir, ancak oynanabilir hâle geldiğinde test edilebili
 | [`cikti.png`](cikti.png) | Programın çalışırken alınmış ekran görüntüsü |
 | [`hesaplayici.py`](hesaplayici.py) | Ödev 3: Oyun dengesi için düşmanı yenme süresi (DPS/TTK) hesaplayıcısı |
 | [`hesaplayici_cikti.png`](hesaplayici_cikti.png) | Hesaplayıcının üç test girdisiyle çalışırken alınmış ekran görüntüsü |
+| [`kayit_defteri.py`](kayit_defteri.py) | Ödev 4: Kafe sipariş kayıt defteri. Kayıtlar sözlüklerden oluşan bir listede; ekleme, listeleme, tarih filtresi, arama ve özet fonksiyonları, `while` menüsü |
+| [`kayit_defteri_listeler.py`](kayit_defteri_listeler.py) | Ödev 4 tasarım karşılaştırması: aynı uygulamanın sözlük kullanmadan, yalnızca listelerle yazılmış sürümü |
 
 ## Bağlantılar
 
