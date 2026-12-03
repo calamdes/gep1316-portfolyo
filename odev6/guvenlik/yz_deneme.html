@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Güvenlik denemesi – YZ'nin ilk kodu</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; color: #1f2a44; }
+    .uyari { padding: 0.8rem 1rem; background: #fff4e5; border-left: 4px solid #b45309; }
+    form { display: grid; gap: 0.4rem; }
+    input, textarea { font: inherit; padding: 0.5rem; border: 2px solid #767f91; border-radius: 6px; }
+    button { font: inherit; padding: 0.6rem; margin-top: 0.5rem; }
+    .mesaj { padding: 0.5rem; margin-top: 0.5rem; background: #f4f5f8; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <p class="uyari"><strong>Deneme sayfası.</strong> Bu sayfa YZ'nin ilk ürettiği güvensiz kodu
+     (yz_ilk_kod.js) çalıştırır. Sorunları göstermek için hazırlandı; asıl sitede kullanılmaz.</p>
+  <h1>İletişim (YZ'nin ilk sürümü)</h1>
+  <form id="form">
+    <label for="ad">Ad</label>          <input id="ad">
+    <label for="eposta">E-posta</label> <input id="eposta">
+    <label for="telefon">Telefon</label><input id="telefon">
+    <label for="dogum">Doğum tarihi</label><input id="dogum" type="date">
+    <label for="mesaj">Mesaj</label>    <textarea id="mesaj"></textarea>
+    <button type="submit">Gönder</button>
+  </form>
+  <h2>Son mesajlar</h2>
+  <div id="mesajlar"></div>
+  <script src="yz_ilk_kod.js"></script>
+</body>
+</html>

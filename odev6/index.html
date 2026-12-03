@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammed Mustafa Koyuncu'nun dijital kartviziti: oyun tasarımı öğrencisi.">
+  <title>Muhammed Mustafa Koyuncu · Dijital Kartvizit</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- defer: betik, sayfa HTML'i tamamen okunduktan sonra çalışır -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <a class="logo" href="#ust" aria-label="Sayfanın başına dön">MM<span>K</span></a>
+    <nav aria-label="Sayfa içi menü">
+      <ul class="nav-list">
+        <li><a href="#hakkimda">Hakkımda</a></li>
+        <li><a href="#projeler">Projeler</a></li>
+        <li><a href="#liste">Öğrenme listem</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+    <!-- ETKİLEŞİM (a): karanlık / aydınlık mod düğmesi -->
+    <button id="tema-dugmesi" class="tema-dugmesi" type="button" aria-pressed="false">
+      <span aria-hidden="true">☾</span> Karanlık mod
+    </button>
+  </header>
+
+  <main id="icerik">
+    <section class="hero" id="ust">
+      <img src="img/avatar.svg" width="200" height="200"
+           alt="Mor-turkuaz arka plan üzerinde oyun kumandası çizimi; Muhammed Mustafa Koyuncu'nun avatarı">
+      <div>
+        <h1>Muhammed Mustafa Koyuncu</h1>
+        <p class="subtitle">Dijital Oyun Tasarımı öğrencisi · Bahçeşehir Üniversitesi</p>
+        <a href="#iletisim" class="btn">Bana ulaşın</a>
+      </div>
+    </section>
+
+    <section id="hakkimda" class="block">
+      <h2>Hakkımda</h2>
+      <p>Oyunların nasıl hissettirdiği kadar, o hissi oluşturan kuralların nasıl kurulduğunu da
+         merak ediyorum. Kodlamayı, bir fikri programcı beklemeden oynanabilir bir prototipe
+         dönüştürmek için öğreniyorum.</p>
+
+      <h3>İlgi alanlarım</h3>
+      <ul class="tags">
+        <li>Oyun mekaniği</li>
+        <li>Seviye tasarımı</li>
+        <li>Oyun testi (QA)</li>
+        <li>Godot ve Unity</li>
+        <li>Python ile prototipleme</li>
+      </ul>
+    </section>
+
+    <section id="projeler" class="block">
+      <h2>Bu dersteki çalışmalarım</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="card-tag">Ödev 1 · Algoritma</p>
+          <h3>Hata raporu önceliklendirme</h3>
+          <p>Oyun testinde bulunan hataları önem sırasına koyan algoritma ve akış şeması.</p>
+          <a href="https://github.com/calamdes/gep1316-portfolyo/tree/main/odev1">Akış şemasını gör<span class="sr-only"> (Ödev 1)</span></a>
+        </article>
+        <article class="card">
+          <p class="card-tag">Ödev 3 · Python</p>
+          <h3>Düşman yenme süresi hesaplayıcısı</h3>
+          <p>Silah hasarı ve düşman canından vuruş sayısını ve süreyi hesaplayan program.</p>
+          <a href="https://github.com/calamdes/gep1316-portfolyo/blob/main/hesaplayici.py">Kodu gör<span class="sr-only"> (Ödev 3)</span></a>
+        </article>
+        <article class="card">
+          <p class="card-tag">Ödev 4 · Fonksiyonlar</p>
+          <h3>Kafe sipariş kayıt defteri</h3>
+          <p>Sözlüklerden oluşan bir listeyle sipariş ekleyen, arayan ve özet çıkaran menü programı.</p>
+          <a href="https://github.com/calamdes/gep1316-portfolyo/blob/main/kayit_defteri.py">Kodu gör<span class="sr-only"> (Ödev 4)</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ETKİLEŞİM (c): öğrenme hedefleri için yapılacaklar listesi -->
+    <section id="liste" class="block">
+      <h2>Öğrenme listem</h2>
+      <p>Bu dönem denemek istediğim konuları ekleyip öğrendikçe işaretliyorum.</p>
+      <form id="liste-formu" class="liste-formu" novalidate>
+        <label for="yeni-hedef">Yeni hedef</label>
+        <div class="liste-satiri">
+          <input type="text" id="yeni-hedef" maxlength="80" autocomplete="off"
+                 aria-describedby="liste-hata">
+          <button type="submit">Ekle</button>
+        </div>
+        <p id="liste-hata" class="hata-mesaji" aria-live="polite"></p>
+      </form>
+      <p id="liste-sayac" class="sayac" aria-live="polite"></p>
+      <ul id="hedef-listesi" class="hedef-listesi"></ul>
+    </section>
+
+    <section id="iletisim" class="block">
+      <h2>İletişim</h2>
+      <p>Proje, soru ya da iş birliği için yazabilirsiniz.</p>
+      <!-- ETKİLEŞİM (b): novalidate ile tarayıcının kendi balonları kapatılır,
+           doğrulamayı script.js yapar ve Türkçe, yol gösteren mesajlar yazar -->
+      <form id="iletisim-formu" class="contact-form" novalidate>
+        <div class="field">
+          <label for="ad">Adınız</label>
+          <input type="text" id="ad" name="ad" autocomplete="name" required
+                 aria-describedby="ad-hata">
+          <p id="ad-hata" class="hata-mesaji" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="eposta">E-posta adresiniz</label>
+          <input type="email" id="eposta" name="eposta" autocomplete="email" required
+                 aria-describedby="eposta-hata">
+          <p id="eposta-hata" class="hata-mesaji" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="mesaj">Mesajınız</label>
+          <textarea id="mesaj" name="mesaj" rows="5" required maxlength="1000"
+                    aria-describedby="mesaj-hata"></textarea>
+          <p id="mesaj-hata" class="hata-mesaji" aria-live="polite"></p>
+        </div>
+
+        <!-- Güvenlik incelemesinden sonra eklenen aydınlatma metni (KVKK) -->
+        <p class="aydinlatma" id="aydinlatma">
+          <strong>Verileriniz hakkında:</strong> Bu sayfa bir sunucuya bağlı değildir.
+          Formdaki bilgiler hiçbir yere gönderilmez ve tarayıcıda da saklanmaz; yalnızca
+          gönderimden sonra ekranda bir teşekkür mesajı göstermek için kullanılır.
+          Sayfa kapatıldığında silinir. Telefon, adres gibi bilgiler istenmez.
+        </p>
+
+        <button type="submit">Gönder</button>
+        <p id="form-sonuc" class="form-sonuc" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Muhammed Mustafa Koyuncu · GEP1316 Kodlama Okuryazarlığı, Ödev 6</p>
+    <p><a href="https://github.com/calamdes/gep1316-portfolyo">GitHub deposu</a></p>
+    <p class="kucuk">Bu sayfa çerez veya izleyici kullanmaz. Yalnızca tema tercihiniz (açık/koyu) tarayıcınızda saklanır.</p>
+  </footer>
+</body>
+</html>

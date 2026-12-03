@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammed Mustafa Koyuncu'nun dijital kartviziti: oyun tasarımı öğrencisi.">
+  <title>Muhammed Mustafa Koyuncu · Dijital Kartvizit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- DEĞİŞİKLİK 4: Klavyeyle gezenler menüyü atlayıp doğrudan içeriğe geçebilsin -->
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <a class="logo" href="#ust" aria-label="Sayfanın başına dön">MM<span>K</span></a>
+    <nav aria-label="Sayfa içi menü">
+      <ul class="nav-list">
+        <li><a href="#hakkimda">Hakkımda</a></li>
+        <li><a href="#projeler">Projeler</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="icerik">
+    <section class="hero" id="ust">
+      <!-- DEĞİŞİKLİK 6: "avatar" yerine görseli gerçekten anlatan alt metin -->
+      <img src="img/avatar.svg" width="200" height="200"
+           alt="Mor-turkuaz arka plan üzerinde oyun kumandası çizimi; Muhammed Mustafa Koyuncu'nun avatarı">
+      <div>
+        <h1>Muhammed Mustafa Koyuncu</h1>
+        <p class="subtitle">Dijital Oyun Tasarımı öğrencisi · Bahçeşehir Üniversitesi</p>
+        <a href="#iletisim" class="btn">Bana ulaşın</a>
+      </div>
+    </section>
+
+    <section id="hakkimda" class="block">
+      <h2>Hakkımda</h2>
+      <!-- DEĞİŞİKLİK 5: YZ'nin genel "tutkuyla bağlıyım" metni yerine kendi notlarım -->
+      <p>Oyunların nasıl hissettirdiği kadar, o hissi oluşturan kuralların nasıl kurulduğunu da
+         merak ediyorum. Kodlamayı, bir fikri programcı beklemeden oynanabilir bir prototipe
+         dönüştürmek için öğreniyorum.</p>
+
+      <h3>İlgi alanlarım</h3>
+      <ul class="tags">
+        <li>Oyun mekaniği</li>
+        <li>Seviye tasarımı</li>
+        <li>Oyun testi (QA)</li>
+        <li>Godot ve Unity</li>
+        <li>Python ile prototipleme</li>
+      </ul>
+    </section>
+
+    <!-- DEĞİŞİKLİK 3: Kartların üstüne h2 eklendi, kart başlıkları h4 yerine h3 oldu -->
+    <section id="projeler" class="block">
+      <h2>Bu dersteki çalışmalarım</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="card-tag">Ödev 1 · Algoritma</p>
+          <h3>Hata raporu önceliklendirme</h3>
+          <p>Oyun testinde bulunan hataları önem sırasına koyan algoritma ve akış şeması.</p>
+          <a href="https://github.com/calamdes/gep1316-portfolyo/tree/main/odev1">Akış şemasını gör<span class="sr-only"> (Ödev 1)</span></a>
+        </article>
+        <article class="card">
+          <p class="card-tag">Ödev 3 · Python</p>
+          <h3>Düşman yenme süresi hesaplayıcısı</h3>
+          <p>Silah hasarı ve düşman canından vuruş sayısını ve süreyi hesaplayan program.</p>
+          <a href="https://github.com/calamdes/gep1316-portfolyo/blob/main/hesaplayici.py">Kodu gör<span class="sr-only"> (Ödev 3)</span></a>
+        </article>
+        <article class="card">
+          <p class="card-tag">Ödev 4 · Fonksiyonlar</p>
+          <h3>Kafe sipariş kayıt defteri</h3>
+          <p>Sözlüklerden oluşan bir listeyle sipariş ekleyen, arayan ve özet çıkaran menü programı.</p>
+          <a href="https://github.com/calamdes/gep1316-portfolyo/blob/main/kayit_defteri.py">Kodu gör<span class="sr-only"> (Ödev 4)</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="iletisim" class="block">
+      <h2>İletişim</h2>
+      <p>Proje, soru ya da iş birliği için yazabilirsiniz.</p>
+      <!-- DEĞİŞİKLİK 7: Gereksiz telefon alanı kaldırıldı; alanlara name, required ve autocomplete eklendi -->
+      <form class="contact-form" action="#" method="post">
+        <div class="field">
+          <label for="ad">Adınız</label>
+          <input type="text" id="ad" name="ad" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="eposta">E-posta adresiniz</label>
+          <input type="email" id="eposta" name="eposta" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="mesaj">Mesajınız</label>
+          <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+        </div>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Muhammed Mustafa Koyuncu · GEP1316 Kodlama Okuryazarlığı, Ödev 5</p>
+    <p><a href="https://github.com/calamdes/gep1316-portfolyo">GitHub deposu</a></p>
+  </footer>
+</body>
+</html>

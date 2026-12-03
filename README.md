@@ -39,6 +39,8 @@ Oyun tasarımında bir fikir, ancak oynanabilir hâle geldiğinde test edilebili
 | [`hesaplayici_cikti.png`](hesaplayici_cikti.png) | Hesaplayıcının üç test girdisiyle çalışırken alınmış ekran görüntüsü |
 | [`kayit_defteri.py`](kayit_defteri.py) | Ödev 4: Kafe sipariş kayıt defteri. Kayıtlar sözlüklerden oluşan bir listede; ekleme, listeleme, tarih filtresi, arama ve özet fonksiyonları, `while` menüsü |
 | [`kayit_defteri_listeler.py`](kayit_defteri_listeler.py) | Ödev 4 tasarım karşılaştırması: aynı uygulamanın sözlük kullanmadan, yalnızca listelerle yazılmış sürümü |
+| [`odev5/`](odev5) | Ödev 5: HTML/CSS ile tek sayfalık dijital kartvizit ([canlı](https://calamdes.github.io/gep1316-portfolyo/odev5/)). YZ'nin ilk sürümü karşılaştırma için [`odev5/prototip/`](odev5/prototip) klasöründe |
+| [`odev6/`](odev6) | Ödev 6: Kartvizite JavaScript etkileşimleri: karanlık mod, form doğrulama, öğrenme listesi ([canlı](https://calamdes.github.io/gep1316-portfolyo/odev6/)). [`odev6/guvenlik/`](odev6/guvenlik) klasöründe güvenlik incelemesi için saklanan YZ kodu ve XSS deneme sayfası |
 
 ## Bağlantılar
 
